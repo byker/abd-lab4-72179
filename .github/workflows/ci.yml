@@ -69,4 +69,3 @@ jobs:
           WYNIK=$?
           wait $PID_USER $PID_SELECT || true
           exit $WYNIK
-EOF
